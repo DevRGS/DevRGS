@@ -60,13 +60,13 @@ Comecei em 2022 com HTML e CSS nos vídeos do **Gustavo Guanabara** (meu [primei
 ### 🕒 Mexi recentemente em
 
 <!-- recentes:inicio -->
+- [**tradutor-real-time**](https://github.com/DevRGS/tradutor-real-time) · Tradutor para português do Brasil com modelo local ≤1B, OCR e atalhos globais no KDE/Wayla · _13/12/2026_
 - [**Aprendendo-linguagens**](https://github.com/DevRGS/Aprendendo-linguagens) · [abrir](https://devrgs.github.io/Aprendendo-linguagens/) · _30/11/2026_
 - [**sheet-finance**](https://github.com/DevRGS/sheet-finance) · [abrir](https://devrgs.github.io/sheet-finance/) · _18/11/2026_
 - [**site-kau**](https://github.com/DevRGS/site-kau) · [abrir](https://kalix-imports.vercel.app) · _28/10/2026_
 - [**segundo-turno**](https://github.com/DevRGS/segundo-turno) · [abrir](https://devrgs.github.io/segundo-turno/) · _25/10/2026_
-- [**cp-explorer-bao**](https://github.com/DevRGS/cp-explorer-bao) · [abrir](https://devrgs.github.io/cp-explorer-bao/) · _03/09/2026_
 
-<sub>Atualizado automaticamente em 13/12/2026.</sub>
+<sub>Atualizado automaticamente em 14/12/2026.</sub>
 <!-- recentes:fim -->
 
 ## 📊 Estatísticas
