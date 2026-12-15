@@ -66,7 +66,7 @@ Comecei em 2022 com HTML e CSS nos vídeos do **Gustavo Guanabara** (meu [primei
 - [**site-kau**](https://github.com/DevRGS/site-kau) · [abrir](https://kalix-imports.vercel.app) · _28/10/2026_
 - [**segundo-turno**](https://github.com/DevRGS/segundo-turno) · [abrir](https://devrgs.github.io/segundo-turno/) · _25/10/2026_
 
-<sub>Atualizado automaticamente em 14/12/2026.</sub>
+<sub>Atualizado automaticamente em 15/12/2026.</sub>
 <!-- recentes:fim -->
 
 ## 📊 Estatísticas
